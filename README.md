@@ -3,6 +3,8 @@
 REST API cuaca dengan FastAPI, mengambil data dari Visual Crossing,
 dilengkapi cache Redis dan rate limiting.
 
+url git = https://github.com/Valeandroaja/weather---API
+
 ## Fitur
 - Prakiraan 7 atau 30 hari berdasarkan nama kota
 - Cache Redis (TTL dapat diatur)
